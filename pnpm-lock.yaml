@@ -18,8 +18,8 @@ importers:
         specifier: 0.24.0
         version: 0.24.0
       '@atproto/identity':
-        specifier: 0.5.24
-        version: 0.5.24
+        specifier: 0.5.27
+        version: 0.5.27
       '@atproto/repo':
         specifier: 0.11.6
         version: 0.11.6
@@ -41,10 +41,6 @@ packages:
 
   '@atproto-labs/did-resolver@0.3.15':
     resolution: {integrity: sha512-8Wajv3vsfHjyS2ZrJulhJw5cLFY5IYKKJOOCek+rDzrvLiMteayEiM/EpKleUx3mr6Ei31LRUE2iaOMv+bz+Ng==}
-    engines: {node: '>=22'}
-
-  '@atproto-labs/fetch-node@0.4.6':
-    resolution: {integrity: sha512-LD9UGCQ5pVLjANZRuWD+oPWWCkqhPQhdnQaZEZ6KwlrqBb98VK2jxhf3NcwlZOnvBdu/tnMV1ZUEvKnKPxUr5A==}
     engines: {node: '>=22'}
 
   '@atproto-labs/fetch-node@0.5.0':
@@ -107,8 +103,8 @@ packages:
     resolution: {integrity: sha512-8bLfOnaoWBmg9S8naqzk5mG8zYAXfSKT4odB5OHcCAd1o7p6RFb0Rk9WGobEgboKtxP2CIeul6mzI5PUT4v6Gg==}
     engines: {node: '>=22'}
 
-  '@atproto/identity@0.5.24':
-    resolution: {integrity: sha512-VUUa+13/36FDMu7fdWEQC2xKN1L7AIKtXOZyk//V1r61yHSD0tFCVk/YH3TAdULmfWI31X5vq49IPZEsi7dMrQ==}
+  '@atproto/identity@0.5.27':
+    resolution: {integrity: sha512-m3pVbCf8rgNkJJWsJkMV9dPzM6385wF03t9s0+h0peQ+kQbj9ljbkyoIQUmNkxWG4nZ/4/o3I/kUlKUIauazJw==}
     engines: {node: '>=22'}
 
   '@atproto/jwk-jose@0.2.4':
@@ -418,8 +414,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.13.0:
-    resolution: {integrity: sha512-mxbeyRlRhHUTWE1zf/FwDOXTKMhE1vMQRz/o2oOir/5fIWsB79TeZrByMkj019EdDuxPg03jprCjFLxLkmxTCQ==}
+  undici@8.13.1:
+    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
     engines: {node: '>=22.19.0'}
 
   unicode-segmenter@0.14.5:
@@ -442,15 +438,6 @@ snapshots:
       '@atproto/did': 0.5.6
       zod: 4.6.7
 
-  '@atproto-labs/fetch-node@0.4.6':
-    dependencies:
-      '@atproto-labs/fetch': 0.4.3
-      '@atproto-labs/pipe': 0.2.5
-      ipaddr.js: 2.5.0
-      undici_v6: undici@6.29.1
-      undici_v7: undici@7.30.2
-      undici_v8: undici@8.13.0
-
   '@atproto-labs/fetch-node@0.5.0':
     dependencies:
       '@atproto-labs/fetch': 0.5.0
@@ -458,7 +445,7 @@ snapshots:
       ipaddr.js: 2.5.0
       undici_v6: undici@6.29.1
       undici_v7: undici@7.30.2
-      undici_v8: undici@8.13.0
+      undici_v8: undici@8.13.1
 
   '@atproto-labs/fetch@0.4.3':
     dependencies:
@@ -522,7 +509,7 @@ snapshots:
 
   '@atproto/common@0.8.11':
     dependencies:
-      '@atproto/common-web': 0.5.18
+      '@atproto/common-web': 0.5.20
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
       multiformats: 13.4.2
@@ -538,10 +525,10 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@atproto/identity@0.5.24':
+  '@atproto/identity@0.5.27':
     dependencies:
-      '@atproto-labs/fetch-node': 0.4.6
-      '@atproto/common-web': 0.5.18
+      '@atproto-labs/fetch-node': 0.5.0
+      '@atproto/common-web': 0.5.20
       '@atproto/crypto': 0.5.8
 
   '@atproto/jwk-jose@0.2.4':
@@ -832,7 +819,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.13.0: {}
+  undici@8.13.1: {}
 
   unicode-segmenter@0.14.5: {}
 
