@@ -21,8 +21,8 @@ importers:
         specifier: 0.5.24
         version: 0.5.24
       '@atproto/repo':
-        specifier: 0.11.6
-        version: 0.11.6
+        specifier: 0.11.8
+        version: 0.11.8
       '@loftet/auth':
         specifier: file:vendor/loftet-auth-0.3.0.tgz
         version: file:vendor/loftet-auth-0.3.0.tgz
@@ -95,8 +95,8 @@ packages:
     resolution: {integrity: sha512-DluUg40waDOEG7EVaBreiEkNkXlJ1mUvhCrZjuXewUZj78dbmQ19nztgNcgqZ1viHOhiZ5gpH1JkykhnQNjKvA==}
     engines: {node: '>=22'}
 
-  '@atproto/common@0.8.11':
-    resolution: {integrity: sha512-TKq7mYc3zb9RLtF2e9ctR/svp252tyN0x+ujFp7OnJ0R0j3tJioRgCBJRrkb2NZbGstUH1ld+BbcuIIbSbZrGg==}
+  '@atproto/common@0.8.13':
+    resolution: {integrity: sha512-REVnJLLNuRA7yp6gcg1iQ/BGiqRjLoyLcs8mpk0vGYhocsZlbiAqPnCEdsdwQmW5o4Yl++yPmmEuEXHMS7y+EQ==}
     engines: {node: '>=22'}
 
   '@atproto/crypto@0.5.8':
@@ -155,8 +155,8 @@ packages:
     resolution: {integrity: sha512-HhY0n6BJtFlxHJTOwT34uf7BiMaEluuwiZqHkamWoFvl+Gk7bPgWhPslr4kX2J/7ryFxhdsKVj1tjWjy0AhjTw==}
     engines: {node: '>=22'}
 
-  '@atproto/repo@0.11.6':
-    resolution: {integrity: sha512-lmNT/dq5gTRSkFR/zQwKrN6sw5EcqfyRanpeKKsTvXSFmelQvC00j3757fJ6bByBeqems8TDio+iWdMq/z3rPg==}
+  '@atproto/repo@0.11.8':
+    resolution: {integrity: sha512-LK3SPpFXzEkyORW4vmTC978kKCsYcNzWsPlTH4NcQzVvypNxbXW05abpUyRX4a6g73rYCj829FrpkiR6ArRXMA==}
     engines: {node: '>=22'}
 
   '@atproto/syntax@0.7.8':
@@ -418,8 +418,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.13.0:
-    resolution: {integrity: sha512-mxbeyRlRhHUTWE1zf/FwDOXTKMhE1vMQRz/o2oOir/5fIWsB79TeZrByMkj019EdDuxPg03jprCjFLxLkmxTCQ==}
+  undici@8.13.1:
+    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
     engines: {node: '>=22.19.0'}
 
   unicode-segmenter@0.14.5:
@@ -449,7 +449,7 @@ snapshots:
       ipaddr.js: 2.5.0
       undici_v6: undici@6.29.1
       undici_v7: undici@7.30.2
-      undici_v8: undici@8.13.0
+      undici_v8: undici@8.13.1
 
   '@atproto-labs/fetch-node@0.5.0':
     dependencies:
@@ -458,7 +458,7 @@ snapshots:
       ipaddr.js: 2.5.0
       undici_v6: undici@6.29.1
       undici_v7: undici@7.30.2
-      undici_v8: undici@8.13.0
+      undici_v8: undici@8.13.1
 
   '@atproto-labs/fetch@0.4.3':
     dependencies:
@@ -520,9 +520,9 @@ snapshots:
       '@atproto/syntax': 0.7.9
       zod: 4.6.7
 
-  '@atproto/common@0.8.11':
+  '@atproto/common@0.8.13':
     dependencies:
-      '@atproto/common-web': 0.5.18
+      '@atproto/common-web': 0.5.20
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
       multiformats: 13.4.2
@@ -623,14 +623,14 @@ snapshots:
       '@atproto/jwk': 0.7.4
       zod: 4.6.7
 
-  '@atproto/repo@0.11.6':
+  '@atproto/repo@0.11.8':
     dependencies:
-      '@atproto/common': 0.8.11
-      '@atproto/common-web': 0.5.18
+      '@atproto/common': 0.8.13
+      '@atproto/common-web': 0.5.20
       '@atproto/crypto': 0.5.8
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
-      '@atproto/syntax': 0.7.8
+      '@atproto/syntax': 0.7.9
       varint: 6.0.0
       zod: 4.6.7
 
@@ -832,7 +832,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.13.0: {}
+  undici@8.13.1: {}
 
   unicode-segmenter@0.14.5: {}
 
